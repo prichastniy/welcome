@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Причастный — ссылки</title>
+  <meta name="description" content="Официальные ссылки Причастного: Яндекс Музыка, Telegram и TikTok.">
+  <meta property="og:title" content="Причастный — ссылки">
+  <meta property="og:description" content="Слушать, читать и смотреть Причастного.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="assets/logo.png">
+  <link rel="icon" href="assets/logo.png">
+  <style>
+    :root {
+      --bg: #323232;
+      --card: #15191d;
+      --text: #f1f3f5;
+      --muted: #c9ced3;
+      --link-bg: #ced4da;
+      --link-text: #111;
+      --radius: 14px;
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      display: grid;
+      place-items: center;
+      padding: 16px;
+      background: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
+    }
+
+    .card {
+      width: 100%;
+      max-width: 420px;
+      background: var(--card);
+      border-radius: 20px;
+      padding: 24px 18px 18px;
+      text-align: center;
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.25);
+    }
+
+    .logo {
+      width: 96px;
+      height: 96px;
+      border-radius: 50%;
+      object-fit: cover;
+      display: block;
+      margin: 0 auto 12px;
+    }
+
+    h1 {
+      margin: 0;
+      font-size: 24px;
+      line-height: 1.2;
+    }
+
+    .bio {
+      margin: 8px 0 18px;
+      color: var(--muted);
+      font-size: 15px;
+    }
+
+    .links {
+      display: grid;
+      gap: 10px;
+    }
+
+    .btn {
+      display: block;
+      padding: 13px 12px;
+      border-radius: var(--radius);
+      text-decoration: none;
+      background: var(--link-bg);
+      color: var(--link-text);
+      font-size: 16px;
+      transition: transform 0.12s ease, opacity 0.12s ease;
+    }
+
+    .btn:hover { transform: translateY(-1px); }
+    .btn:active { transform: translateY(0); opacity: 0.92; }
+  </style>
+</head>
+<body>
+  <main class="card">
+    <img class="logo" src="assets/logo.png" alt="Логотип Причастный">
+    <h1>причастный</h1>
+    <p class="bio">репер</p>
+
+    <nav class="links" aria-label="Социальные сети">
+      <a class="btn" href="https://music.yandex.com/artist/24926301" target="_blank" rel="noopener noreferrer">слушать на яндекс музыке</a>
+      <a class="btn" href="https://t.me/prichastniy_rap" target="_blank" rel="noopener noreferrer">читать в телеграмме</a>
+      <a class="btn" href="https://www.tiktok.com/@prichastniy" target="_blank" rel="noopener noreferrer">смотреть в тиктоке</a>
+    </nav>
+  </main>
+</body>
+</html>
